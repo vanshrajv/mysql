@@ -1,0 +1,20 @@
+🗂️ What is DDL?
+DDL (Data Definition Language) is a subset of SQL used to define and manage database structures. It includes commands like:
+
+CREATE
+
+ALTER
+
+DROP
+
+TRUNCATE
+
+These commands deal with schema objects such as databases, tables, indexes, and views.
+
+📘 Defining a Database in DDL
+Syntax (SQL Standard / MySQL style):
+sql
+CREATE DATABASE database_name;
+Example:
+sql
+CREATE DATABASE SchoolDB;
